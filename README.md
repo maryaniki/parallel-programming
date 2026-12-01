@@ -11,6 +11,8 @@
 | 1 | [Умножение квадратных матриц с автоматической верификацией](./lab1/) | C++, Python, NumPy |
 | 2 | [Параллельное умножение квадратных матриц](./lab2/) | C++, OpenMP |
 | 3 | [MPI - параллельное перемножение квадратных матриц](./lab3/) | C++, MPI |
+| 4 | [CUDA - параллельное перемножение квадратных матриц](./lab4/) | C++, CUDA |
+
 
 ## Структура проекта
 
@@ -38,6 +40,11 @@ parallel-programming/
 │   ├── script.pbs
 │   └── README.md
 │
+├── lab4/
+│   ├── main.cu
+│   ├── results.txt
+│   └── README.md
+│
 ├── CMakeLists.txt
 ├── CMakePresets.json
 ├── .gitignore
@@ -52,3 +59,4 @@ parallel-programming/
 - NumPy
 - OpenMP
 - MPI
+- CUDA

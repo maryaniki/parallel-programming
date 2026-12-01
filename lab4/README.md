@@ -15,7 +15,7 @@
 parallel-programming/
 │
 ├── lab4/
-│   ├── matrix.cu          # Основная программа на C++ с CUDA
+│   ├── main.cu          # Основная программа на C++ с CUDA
 │   ├── results.txt        # Результаты измерений
 │   └── README.md
 │
@@ -198,13 +198,13 @@ xychart-beta
 Компиляция CUDA-программы выполняется с помощью компилятора `nvcc`:
 
 ```bash
-!nvcc matrix.cu -o matrix
+!nvcc main.cu -o main
 ```
 
 ### Запуск экспериментов
 
 ```bash
-!./matrix
+!./main
 ```
 
 После завершения работы результаты сохраняются в файл `/content/results.txt`.
